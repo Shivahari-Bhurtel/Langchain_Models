@@ -1,0 +1,17 @@
+
+from langchain_ollama import OllamaEmbeddings
+
+embeddings = OllamaEmbeddings(
+    model="bge-m3:latest",
+    base_url="http://localhost:11434"
+)
+
+text = "Kathmandu is the capital of Nepal."
+
+vector = embeddings.embed_query(text)
+
+print("Embedding dimensions:", len(vector))
+print("First 10 values:", vector[:10])
+
+score = embeddings.similarity_score(vector, vector)
+print("Similarity score with itself:", score)
