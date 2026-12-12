@@ -1,15 +1,15 @@
+
 # LangChain Core
 langchain
 langchain-core
 
-# OpenAI Integration
-langchain-openai
-openai
+# Groq Integration
+langchain-groq
 
 # Anthropic Integration
 langchain-anthropic
 
-# Google Gemini (PaLM) Integration
+# Google Gemini Integration
 langchain-google-genai
 google-generativeai
 
